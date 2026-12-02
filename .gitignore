@@ -13,3 +13,5 @@ cagent/.cagent_first_run
 *.key
 .env
 *token*
+.env.*
+*.env
