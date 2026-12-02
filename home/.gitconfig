@@ -1,0 +1,9 @@
+[user]
+	name = Pavitar Rana
+	email = ranapavitar14@gmail.com
+[pull]
+	rebase = true
+[rebase]
+	autoStash = true
+[core]
+	excludesfile = /Users/pavitarrana/.config/git/ignore

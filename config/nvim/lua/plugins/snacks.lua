@@ -2,13 +2,13 @@ return {
   {
     "folke/snacks.nvim",
     opts = {
-      explorer = {
-        -- Show hidden and ignored files (like .env) in the file tree
-        hidden = true,
-        ignored = true,
-      },
       picker = {
         sources = {
+          -- File explorer (<leader>e): show hidden and gitignored files by default
+          explorer = {
+            hidden = true,
+            ignored = true,
+          },
           files = {
             -- Show hidden files (like .env) but exclude gitignored dirs like node_modules
             hidden = true,

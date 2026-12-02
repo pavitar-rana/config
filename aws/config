@@ -1,0 +1,6 @@
+[default]
+login_session = arn:aws:iam::664418990468:root
+region = ap-south-1
+[profile insta]
+login_session = arn:aws:iam::664418990468:root
+region = ap-south-1

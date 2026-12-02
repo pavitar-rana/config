@@ -1,0 +1,2 @@
+# Close tabs/windows/splits without a confirmation prompt
+confirm-close-surface = false
