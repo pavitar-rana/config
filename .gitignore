@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+gcloud/
+gh/hosts.yml
+configstore/
+raycast/extensions/
+iterm2/sockets/
+iterm2/AppSupport
+zed/conversations/
+cagent/.cagent_first_run
+*credentials*
+*.pem
+*.key
+.env
+*token*
